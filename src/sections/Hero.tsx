@@ -7,6 +7,12 @@ import leetcodeLogo from "@/assets/icons/lclogo.png";
 import linkedinlogo from "@/assets/icons/linkedinlogo.png";
 import resumelogo from "@/assets/icons/resumelogo.png";
 
+
+import CardHeader from "@/components/CardHeader";
+import Card from "@/components/Card";
+import ToolboxItems from "@/components/ToolboxItems";
+import {toolbox} from "@/data";
+
 export const HeroSection = () => {
   return (
     <div className="py-32 md:py-48 lg:py-40 relative z-2">
@@ -25,20 +31,22 @@ export const HeroSection = () => {
               <div className="bg-green-500 absolute inset-0 rounded-full animate-pingLarge"></div>
             </div>
             <div className="text-small font-medium">
-              Seeking Software Engineering & Product Manager Roles
+              Sr. Program Manager @ SurveyMonkey
             </div>
           </div>
-        
+
           <div className="max-w-lg mx-auto">
             <h1 className="text-3xl md:text-5xl text-center mt-10 mb-6 tracking-wide font-bold">
               Hi, I'm Courtney!
             </h1>
             <p className="mt-4 mb-6 text-center text-white/80 md:text-lg">
-              Second-year Computer Science student at the University of Guelph
-              and recent graduate of BrainStation's Software Engineering
-              bootcamp. Alongside 8+ YOE in SaaS Customer Success, Operations,
-              and Project Management, I specialize in building scalable,
-              user-centric applications using modern tech stacks.
+              I have 8+ years of experience across customer success, gtm operations, 
+              revenue strategy, and program management. I specialize in translating complex
+              business challenges into scalable, data-driven solutions, with experience
+              spanning process automation, business intelligence, financial forecasting,
+              and systems development. Outside of my work I enjoy exploring software development, 
+              experimenting with new technologies, and building projects like this one to 
+              put my skills into practice. 
             </p>
           </div>
 
@@ -105,10 +113,36 @@ export const HeroSection = () => {
             </a>
           </div>
 
+          {/* THIS IS WHERE WE WANT THE TOOLBOX */}
+
+         {/* <div className="mt-20 flex flex-col gap-8">
+         
+            <div className="grid grid-cols-1 gap-8 md:grid-cols-5 lg:grid-cols-3">
+              <Card className="h-[320px] md:col-span-3 lg:col-span-2">
+             
+                <CardHeader
+                  title="My Toolbox"
+                  description="Discover the tools & technologies behind my creations"
+                />
+                <ToolboxItems
+                  items={toolbox}
+                  itemsWrapperClassName="animate-moveLeft [animation-duration:40s]"
+                />
+                <ToolboxItems
+                  items={toolbox}
+                  className="mt-6"
+                  itemsWrapperClassName="animate-moveRight [animation-duration:28s]"
+                />
+              </Card>
+            </div>
+          </div> */}
+
+          {/* THIS IS THE END OF THE TOOLBOX */}
+
           <div className="flex flex-col md:flex-row justify-center items-center mt-8 gap-4">
             <a href="#projects">
               <MagicButton
-                title="See my work"
+                title="See my projects"
                 icon={<ArrowDown className="size-4" />}
                 position="right"
               />
